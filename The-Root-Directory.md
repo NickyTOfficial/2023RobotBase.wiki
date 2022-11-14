@@ -1,0 +1,1 @@
+The root directory is home to the classes that are high up on the class hierarchy. These are very important/highly used classes that control several other subsystems or commands. It helps keep things organized for future travelers. 
